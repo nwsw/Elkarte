@@ -150,7 +150,7 @@ function sendmail($to, $subject, $message, $from = null, $message_id = null, $se
 
 	// Return path, date, mailer
 	if ($use_sendmail)
-		$headers .= 'Return-Path: <' . $return_path . '>' . $line_break;
+		$headers = 'Return-Path: <' . $return_path . '>' . $line_break . $headers;
 	$headers .= 'Date: ' . gmdate('D, d M Y H:i:s') . ' -0000' . $line_break;
 	$headers .= 'X-Mailer: ELK' . $line_break;
 
