@@ -80,7 +80,7 @@ class BBCParser
 	 * @param \BBC\Autolink|null $autolinker
 	 * @param \BBC\HtmlParser|null $html_parser
 	 */
-	public function __construct(Codes $bbc, Autolink $autolinker = null, HtmlParser $html_parser = null)
+	public function __construct(Codes $bbc, ?Autolink $autolinker = null, ?HtmlParser $html_parser = null)
 	{
 		$this->bbc = $bbc;
 
